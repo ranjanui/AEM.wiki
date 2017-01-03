@@ -8,3 +8,7 @@
  * Apache Sling
  * JCR
  * CRX
+
+
+# Syllabus
+1. Getting started
