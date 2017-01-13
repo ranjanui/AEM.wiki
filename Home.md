@@ -7,25 +7,25 @@
  * [Angular JS With AEM CMS](http://www.digitalmarketingmaturitymodel.com/using-angular-js-with-aem-cms/)
 
 # Points
- * include global jsp file
+ * **include global jsp file**
    <%@include file="/libs/foundation/global.jsp" %>
  
- * Using Properties Object:
+ * **Using Properties Object:**
    <%= properties.get("jcr:title") %>
 
- * Using currentPage Object
+ * **Using currentPage Object**
    <%= currentPage.getTitle() %>
    <%= currentPage.getName() %>
    <%= currentPage.getPath() %>
    <%= currentPage.getDepth() %>
 
- * Using currentNode Object
+ * **Using currentNode Object**
    <%= currentNode.getProperty("jcr:title") %>
    <%= currentNode.getName() %>
    <%= currentNode.getPath() %>
    <%= currentNode.getDepth() %>
 
- * include one jsp in to other:
+ * **include one jsp in to other:**
    <cq:include script="body.jsp" />
 
 
