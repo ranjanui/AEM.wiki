@@ -1,10 +1,33 @@
-# AEM Tutorial
+# Resources
  * AEM Historical Introduction - [History of CQ - AEM](http://www.aemcq5tutorials.com/tutorials/adobe-aem-history/)
  * [Beginners Guide - indexed Tutorial](http://www.aemcq5tutorials.com/tutorials/aem-cq5-tutorial/)
  * Best Practices - [Folder Structure](http://www.aemcq5tutorials.com/tutorials/adobe-aem-and-cq5-best-practices/)
  * [http://www.aemstuff.com](http://www.aemstuff.com/)
  * [Debugging in AEM](https://www.youtube.com/watch?v=E5VCO2DBqdU)
  * [Angular JS With AEM CMS](http://www.digitalmarketingmaturitymodel.com/using-angular-js-with-aem-cms/)
+
+# Points
+ * include global jsp file
+   <%@include file="/libs/foundation/global.jsp" %>
+ 
+ * Using Properties Object:
+   <%= properties.get("jcr:title") %>
+
+ * Using currentPage Object
+   <%= currentPage.getTitle() %>
+   <%= currentPage.getName() %>
+   <%= currentPage.getPath() %>
+   <%= currentPage.getDepth() %>
+
+ * Using currentNode Object
+   <%= currentNode.getProperty("jcr:title") %>
+   <%= currentNode.getName() %>
+   <%= currentNode.getPath() %>
+   <%= currentNode.getDepth() %>
+
+ * include one jsp in to other:
+   <cq:include script="body.jsp" />
+
 
 ## terms
  * OSGI 
