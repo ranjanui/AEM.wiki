@@ -1,4 +1,5 @@
 > Sightly is new AEM templating system introduced in AEM6.0.
+
 * AEM6.0 prefer Sightly more over jsp & esp(ecmascript server pages), but AEM still has support for jsp & esp.
 * Specifiying the presentation logic
 * Sightly is HTML5, It uses data-sly- attribute and content part
