@@ -4,8 +4,10 @@
 * Specifiying the presentation logic
 * Sightly is HTML5, It uses data-sly- attribute and content part
 * we can use sighlty with jsp as well and vice versa
+  ```
   <cq:include script="footer.sly">
   <div data-sly-include="footer.jsp" />
+  ```
 
 * Every sightly markup is a valid HTML5 document
 ```
