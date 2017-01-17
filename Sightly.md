@@ -18,7 +18,7 @@
      </ul>
   </div>
 
-### **Sightly Expression Language **: ${} - at run time this expression evaluated
+### Sightly Expression Language : ${} - at run time this expression evaluated
     Expression Syntax includes: literal, variables, operators and options
     * **Literals**:
       Boolean: ${true}, ${false}
