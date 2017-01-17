@@ -35,4 +35,4 @@
      Sightly specific attribute
 
 ### Sightly Comment: 
-    ```<!--/* Sightly comment */-->```
+    `<!--/* Sightly comment */-->`
