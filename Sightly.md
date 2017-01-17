@@ -31,8 +31,8 @@
       Floating Point: **not support**
       String: ${"foo"}, ${'foo'}
       
-### Sightly Data Attribute: 
+### Sightly Data Attribute
      Sightly specific attribute
 
-### Sightly Comment: 
+### Sightly Comment
     <!--/* Sightly comment */-->
