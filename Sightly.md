@@ -7,6 +7,7 @@
   <div data-sly-include="footer.jsp" />
 
 * Every sightly markup is a valid HTML5 document
+```
   <div class="sightly-example">
      <header data-sly-include="header.html"></header>
      <h1 data-sly-test="${properties.title}">${properties.title}</h1>
@@ -17,7 +18,7 @@
         <li>${child.name}</li>
      </ul>
   </div>
-
+```
 ### Sightly Expression Language : ${} - at run time this expression evaluated
     Expression Syntax includes: literal, variables, operators and options
     * **Literals**:
