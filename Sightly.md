@@ -23,11 +23,12 @@
 ### Sightly Expression Language : ${} - at run time this expression evaluated
     Expression Syntax includes: literal, variables, operators and options
     * **Literals**:
+      ```
       Boolean: ${true}, ${false}
       Integers: ${42}, ${42e2}
       Floating Point: **not support**
       String: ${"foo"}, ${'foo'}
-
+      ```
 ### **Sightly Data Attribute **: Sightly specific attribute
-### **Sightly Comment **: <!--/* Sightly comment */-->
+### **Sightly Comment **: ```<!--/* Sightly comment */-->```
 ### ****
