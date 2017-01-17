@@ -5,6 +5,7 @@
  * [http://www.aemstuff.com](http://www.aemstuff.com/)
  * [Debugging in AEM](https://www.youtube.com/watch?v=E5VCO2DBqdU)
  * [Angular JS With AEM CMS](http://www.digitalmarketingmaturitymodel.com/using-angular-js-with-aem-cms/)
+ * [curl-aem-commands](https://hashimkhan.in/aem-adobecq5-code-templates/curl-aem-commands/) 
 
 # Points
  * **include global jsp file**
