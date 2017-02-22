@@ -53,4 +53,35 @@ CRXDE
 * cq:template is property associated with all template
 * sling:resourceType property points the script that used to render the layout
 
+## Creating Template
+####Creating Template
+* Create a folder inside app - aem-company
+* inside aem-company - create two folder - components and templates
+* create new template inside template folder - 
+```
+Label: homepage
+Title: AEM Company Home Page
+Description: AEM Company's Homepage //optional
+ResourceType:aem-company/components/homepage //sling resource type(render script)
+Ranking: 100 //order in which template should appear
+```
+* Next
+* Allowed path -> /content(/.*)? //template will appear in content folder where all pages are.
+* Next -> next -> Save
+* Render Script: Created as a part of component(not a simple component that can be drag & drop), it is a component that provides layout of the page.
 
+#### Creating Rendering Script/Page Component
+* Right click on component -> create new Component
+* Fill the below details:
+```
+Label: homepage
+Title: AEM Company Home page Component
+Description: AEM Company's Homepage Components
+Super Type: wcm/foundation/components/page //behavior of the page to be inherited
+Group: AEM Company
+```
+* next -> next -> next -> ok
+* Homepage component is created now, and when you go inside this component you can see the homepage.jsp while where default rendering script is there.
+
+
+ 
