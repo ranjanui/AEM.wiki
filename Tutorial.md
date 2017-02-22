@@ -23,9 +23,34 @@
 * ./status or status.bat
 
 ## Run Mode
+* Tune your AEM Instance for specific purpose - author or publish, Test, Development, intranet others
+* Author / Publish and samplecontent / nosamplecontent
 
  
 
 # 
 * Projects - All existing Projects
-* Sites - 
+* Sites - Sample sites that are referencing to your project
+* Apps - Apps related to your sites
+* Forms - Lifecycle forms
+* Assets - digital assets - images, videos, docs etc
+* Communities - 
+* Too
+
+## Different Console
+* projects.html or siteadmin
+
+
+CRXDE
+* In AEM data is saved in tar files
+* Data has nodes and properties
+* CRXDE lite provide interface where you can see these data and properties
+* It allows you to create and updates the nodes and properties
+
+* In AEM 6+ Templating language - Slightly
+* Component Folder - All user generated page
+* Apps folder - all components and templates created associated with your projects
+* cq:template is property associated with all template
+* sling:resourceType property points the script that used to render the layout
+
+
