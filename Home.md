@@ -7,6 +7,8 @@
  * [Angular JS With AEM CMS](http://www.digitalmarketingmaturitymodel.com/using-angular-js-with-aem-cms/)
  * [curl-aem-commands](https://hashimkhan.in/aem-adobecq5-code-templates/curl-aem-commands/) 
 
+ * [Create website in AEM](http://www.aemcq5tutorials.com/tutorials/aem-create-a-website-in-cq5/#create%20website structure in aem)
+
 # Points
  * **include global jsp file**
    <%@include file="/libs/foundation/global.jsp" %>
