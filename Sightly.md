@@ -1,4 +1,5 @@
 Quick Ref: [link](http://aemtuts.com/aem-sightly-quick-reference/)
+* Sightly useful link - [http://www.codermag.net/2016/02/sightly-tutorial-for-beginners-aem.html](http://www.codermag.net/2016/02/sightly-tutorial-for-beginners-aem.html)
 
 > Sightly is new AEM templating system introduced in AEM6.0.
 
