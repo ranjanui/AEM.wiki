@@ -49,4 +49,9 @@
 * "." start at any name signifies, it is hidden file
 * .content.xml file used by sling framework to understand the nody type definition when it reads data from JCR
 
-### 
+# xtype
+* An xtype is a symbolic name given to a class.
+* 
+
+# Query CQ’s JCR with SQL or XPath
+* /crx/explorer/ui/search.jsp
