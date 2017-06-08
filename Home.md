@@ -9,6 +9,7 @@
 
  * [Create website in AEM](http://www.aemcq5tutorials.com/tutorials/aem-create-a-website-in-cq5/#create%20website structure in aem)
  * [Component Devemopment](https://docs.adobe.com/docs/v5_1/html-resources/cq5_guide_developer/ch07.html#d7641e2818)
+ * [AEM 6.2 Documentation](https://docs.adobe.com/docs/en/aem/6-2.html)
 # Points
  * **include global jsp file**
    <%@include file="/libs/foundation/global.jsp" %>
