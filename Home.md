@@ -8,7 +8,7 @@
  * [curl-aem-commands](https://hashimkhan.in/aem-adobecq5-code-templates/curl-aem-commands/) 
 
  * [Create website in AEM](http://www.aemcq5tutorials.com/tutorials/aem-create-a-website-in-cq5/#create%20website structure in aem)
-
+ * [Component Devemopment](https://docs.adobe.com/docs/v5_1/html-resources/cq5_guide_developer/ch07.html#d7641e2818)
 # Points
  * **include global jsp file**
    <%@include file="/libs/foundation/global.jsp" %>
