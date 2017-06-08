@@ -42,3 +42,11 @@
 
 # Syllabus
 1. Getting started
+
+
+#Files
+### .content.xml
+* "." start at any name signifies, it is hidden file
+* .content.xml file used by sling framework to understand the nody type definition when it reads data from JCR
+
+### 
