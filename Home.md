@@ -55,3 +55,16 @@
 
 # Query CQ’s JCR with SQL or XPath
 * /crx/explorer/ui/search.jsp
+
+# Setup with Eclipse, Maven
+* ref - [https://helpx.adobe.com/experience-manager/using/creating-aem-project-using-eclipse.html](https://helpx.adobe.com/experience-manager/using/creating-aem-project-using-eclipse.html)
+* Install Eclipse
+* Install Maven
+* mvn --version
+* copy the Maven configuration file named settings.xml from [install location]\apache-maven-3.0.4\conf\ to your user profile. For example, C:\Users\scottm\.m2\
+* You have to configure your settings.xml file to use Adobe’s public repository. For information, see Adobe Public Maven Repository at http://repo.adobe.com/
+* Create an Experience Manager archetype project by using the Maven archetype plugin
+* Suppose your working directory is C:\AdobeCQ, the maven archetype command is
+```
+mvn archetype:generate -DarchetypeRepository=http://repo.adobe.com/nexus/content/groups/public/ -DarchetypeGroupId=com.day.jcr.vault -DarchetypeArtifactId=multimodule-content-package-archetype -DarchetypeVersion=1.0.2 -DgroupId=com.aem.community -DartifactId=echoproject -Dversion=1.0-SNAPSHOT -Dpackage=com.aem.community -DappsFolderName=myproject -DartifactName="My Project" -DcqVersion="5.6.1" -DpackageGroup="My Company"
+```
