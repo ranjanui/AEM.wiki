@@ -1,4 +1,5 @@
 # Resources
+ * [Curl commad](https://hashimkhan.in/2015/05/27/aem-with-curl/) 
  * AEM Historical Introduction - [History of CQ - AEM](http://www.aemcq5tutorials.com/tutorials/adobe-aem-history/)
  * [Beginners Guide - indexed Tutorial](http://www.aemcq5tutorials.com/tutorials/aem-cq5-tutorial/)
  * Best Practices - [Folder Structure](http://www.aemcq5tutorials.com/tutorials/adobe-aem-and-cq5-best-practices/)
