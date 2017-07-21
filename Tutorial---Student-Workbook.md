@@ -225,3 +225,69 @@ ResourccePage
 </body>
 </html>
 ```
+
+# AEM Authoring Framework - Components & Design
+### Modularize Page Component
+* <%@ include file="myscript.jsp" %> or <div data-sly-include="myscript.html"/>
+* Using jsp <cq:include script="myscript.jsp"> - adobe recommanded for jsp
+* Using sling include - <sling:include>
+* Component in AEM are subject to 3 different hierarchy
+
+1. **ResourceType Hierarchy**
+* Used to extend components using the property sling:resourceType
+* Inherit components from base component
+* Local copy of a component element will take precedence over an inherited element.
+
+2. **Container Hierarchy**
+* Used to populate configuration settings to the child component and is most commonly used in a paragraph system. eg: configuration settings for the edit bar button, control set layout(editbars, rollovers etc), dialog layout(inline, floating etc) can be defined on the parent component and propagated to the children components
+* cq:editConfig and cq:childEditConfig are propagated
+
+3. **include hierarchy**
+* imposed at runtime by sequence of include
+
+* you can find the foundation components at two location
+- libs/foundation/components - jsps
+- libs/wcm/foundation/components - sightly
+
+
+#### Adding the design
+
+
+
+```
+//top nav~ topnav.html
+<ul class=”topnav” data-sly-list=”${currentPage.listChildren}”>
+  <li><a href=”${item.path}.html”>${item.title}</a></li>
+</ul>
+
+//header.html
+<div class=”body_header header container_16”>
+  <div class=”header_logo grid_8”>logo</div>
+  <div class=”header_topnav grid_8 search_area”>
+    <div>toptoolbar</div>
+  </div>
+  <div class=”content_topnav toptoolbar toolbar” data-sly-resource=”${‘topnav’ @ resourceType=’training/components/topnav’}”></div>
+</div>
+```
+
+#### Add log message from the script
+* Implemented Log4j framework
+* initialization of Logger object called log, has already been accomplished in during inclusion of global.jsp.
+* possible methods: trace(), debug(), info(), warn(), error(), message
+```
+//topnav.html
+<ul class=”topnav” data-sly-use.topnav=”topnav.js” data-sly-list=”${topnav.root.listChildren}”>
+  <li data-sly-test=”${!item.isHideInNav}”><a href=”${item.path}.html”>${item.title}</a></li>
+</ul>
+
+//topnav.js
+use(function() {
+  log.error(“Hello world: I am from” +currentPage.getName());
+  return {
+    root: currentPage.getAbsoluteParent(2)
+   };
+});
+
+* goto crx-quickstart/logs folder
+* open error.log
+```
