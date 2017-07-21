@@ -95,6 +95,7 @@ replication process then transports that content to the publish environment.
 ```
 
 #### Templates:
+[https://docs.adobe.com/docs/en/aem/6-2/develop/templates.html](https://docs.adobe.com/docs/en/aem/6-2/develop/templates.html)
 * Used to create a page, defines which components can be used within the selected scope.
 * hierarchy of nodes that have the same structure as the page to be created, but only with the actual content.
 * present you a selection of components available for use. 
@@ -291,3 +292,14 @@ use(function() {
 * goto crx-quickstart/logs folder
 * open error.log
 ```
+
+
+# AEM Authoring Framework: Dialogs
+* Dialog boxes for components
+* Author to input content.
+* Two types of dialog boxes. 1. Classic UI 2. Touch Optimized UI
+
+#### Touch Optimized UI
+* Make use of Granitejs, all element that you use for creating the dialogs are saved in /libs/granite/ui/components/foundation/form directory
+* Root node of dialog should extend cq/gui/components/authoring/dialog
+
