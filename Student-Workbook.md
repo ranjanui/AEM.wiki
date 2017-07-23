@@ -11,9 +11,6 @@
 
 
 
-
-
-
 # Getting_Started
 ### AEM - Adobe Experience Manager - helps you organize, create, and manage the delivery of creative assets and other
 content across your digital marketing channels, including web, mobile, email, communities, and video. AEM provides out-of-the-box integration with other Adobe Marketing Cloud solutions.
@@ -82,7 +79,10 @@ replication process then transports that content to the publish environment.
 * CRXde Lite: http://localhost:4502/crx/de
 * 
 
-
+# OSGI Framework
+### OSGI and Apache Sling
+* OSGI: dynamic module system for java
+* Sling Framework: Web framework designed to expose a JCR content repository through HTTP rest API.
 
 # AEM Authoring Framework - Template
 #### creating website
