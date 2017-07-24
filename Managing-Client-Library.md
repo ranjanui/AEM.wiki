@@ -38,9 +38,6 @@
 * first create the .css and or .js files within the folder
 * then creaate a css.txt and /js.txt file, defining the files to load.
 clientlib-test
-|
-+-- css
-     |
-     +-- sample.css
-     |
+|-- css
+     |-- sample.css
      css.txt 
