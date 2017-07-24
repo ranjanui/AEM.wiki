@@ -3,16 +3,14 @@ Quick Ref: [link](http://aemtuts.com/aem-sightly-quick-reference/)
 * [http://blogs.adobe.com/experiencedelivers/experience-management/htl-intro-part-1/](http://blogs.adobe.com/experiencedelivers/experience-management/htl-intro-part-1/)
 
 
-> Sightly is new AEM templating system introduced in AEM6.0.
-
-* AEM6.0 prefer Sightly more over jsp & esp(ecmascript server pages), but AEM still has support for jsp & esp.
-* Specifiying the presentation logic
+* Sightly is new AEM templating system introduced in AEM6.0.
+* HTL(HTML Templating language) is capable of automatically applying the proper context-aware escaping to all variables being output to the presentation layer.
 * Sightly is HTML5, It uses data-sly- attribute and content part
 * we can use sighlty with jsp as well and vice versa
-  ```
-  <cq:include script="footer.sly">
-  <div data-sly-include="footer.jsp" />
-  ```
+```
+<cq:include script="footer.sly">
+<div data-sly-include="footer.jsp" />
+```
 
 * Every sightly markup is a valid HTML5 document
 ```
