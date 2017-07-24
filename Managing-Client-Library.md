@@ -37,7 +37,25 @@
 ### Declare the js/css files
 * first create the .css and or .js files within the folder
 * then creaate a css.txt and /js.txt file, defining the files to load.
+```
 clientlib-test
-|-- css
-     |-- sample.css
-     css.txt 
+  |-- css
+       |-- sample.css
+       css.txt 
+```
+
+### Load client library
+* Using link tag
+```
+<link rel="stylesheet" href="/apps/ocrgrps/components/text3/clientlib-test.css" type="text/css">
+```
+
+* Using Tag library
+```
+<cq:includeClinetLib categories="ocq.textthree" /
+```
+
+* Using HTML Library manager
+```
+ClientLibraryManager.include(out, 'ocq.textthree');
+```
