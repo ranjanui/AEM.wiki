@@ -303,3 +303,6 @@ use(function() {
 * Make use of Granitejs, all element that you use for creating the dialogs are saved in /libs/granite/ui/components/foundation/form directory
 * Root node of dialog should extend cq/gui/components/authoring/dialog
 
+# AEM Authoring Framework - Foundation Components, Internationalization, and Client Library
+* Adobe provides you a large number of components that you can useto build your website.
+
