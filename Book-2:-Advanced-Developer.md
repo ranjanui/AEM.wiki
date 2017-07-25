@@ -18,6 +18,14 @@
 17. Client Libraries
 
 
+* AEM Application modules sit on the top of AEM Shared framework, -> Granite, contains all the functionality that is shared among all the application modules. AEM applications -> Sites, Assets, Apps etc, 
+
+# 01 Development Models for Teams
+* Using Maven build the project(POM) - Project object Model
+* nt:file , nt:folder
+* other types rendered as directories in the file system with sets of properties and values in a specific file called .context.xml
+
+
 # 17. Client Libraries
 * Client Libraries are a folder of node type cq:ClientLibraryFolder, that contains client side assets, css and js files and required resources. eg: images and fonts
 * convention: under /etc/clientlibs or within the component folder
