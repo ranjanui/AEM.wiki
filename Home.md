@@ -1,3 +1,18 @@
+# AEM Maven Command
+## Create New AEM Project Using Maven
+//with two folder 1. content, 2. Bundle
+```
+mvn archetype:generate -DarchetypeRepository=http://repo.adobe.com/nexus/content/groups/public/  -DarchetypeGroupId=com.day.jcr.vault -DarchetypeArtifactId=multimodule-content-package-archetype -DarchetypeVersion=1.0.2 -DgroupId=cq5tutorials  -DartifactId=myCqMavenproject -Dversion=1.0-SNAPSHOT -Dpackage=com.blogspot.cq5tutorials  -DappsFolderName=myCqMavenproject  -DartifactName="my Cq Maven project"   -DcqVersion="5.6.1"  -DpackageGroup="com.blogspot.cq5tutorials"
+
+```
+
+```
+mvn archetype:generate -DarchetypeGroupId=com.adobe.granite.archetypes -DarchetypeArtifactId=aem-project-archetype -DarchetypeVersion=10 -DarchetypeRepository=https://repo.adobe.com/nexus/content/groups/public/
+```
+
+
+
+
 # Resources
  * [Curl commad](https://hashimkhan.in/2015/05/27/aem-with-curl/) 
  * [http://versatileankur.blogspot.in/2015/07/aem-templates-in-details.html](http://versatileankur.blogspot.in/2015/07/aem-templates-in-details.html) 
