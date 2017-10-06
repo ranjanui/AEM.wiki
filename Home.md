@@ -1,4 +1,7 @@
 # AEM Maven Command
+
+* http://localhost:4502/etc/designs/support/coveolibs/css/core.css**?debug=true**
+
 ## Create New AEM Project Using Maven
 //with two folder 1. content, 2. Bundle
 ```
